@@ -1,130 +1,152 @@
-font-face{
-    font-family: "Inter";
-    src: url("../webfonts/Inter-VariableFont_opsz\,wght.ttf");
+font-face {
+  font-family: "Inter";
+  src: url("../webfonts/Inter-VariableFont_opsz\,wght.ttf");
 }
-:root{
-    --body-font:"Inter",sans-shreif;
-    --main-color:#fffdfa;
-    --second-color:#671d02;
-    --shadow-color:#ffd8c9;
-    --navbar-color:#f16c29;
-   --text-color-gradient: linear-gradient(90deg, #ea4a0f,#943403,#9f3109);
-   --text-gradient:linear-gradient(90deg, #fd974e,#e9691f);
-   --btn-gradient:linear-gradient(90deg,#ee671b, #cd5b31,#993814);
-  --icon-3-gradient:linear-gradient(to right,#ff7221, #cd5b31);
-  --icon-4-gradient:linear-gradient(90deg, #ae4823,#ee671b);
-  --icon-5-gradient:linear-gradient(to bottom, #ae4823,#ee671b);
-  --icon-6-gradient:linear-gradient(90deg, #993e1d,#ee671b);
+:root {
+  --body-font: "Inter", sans-shreif;
+  --main-color: #fffdfa;
+  --second-color: #671d02;
+  --shadow-color: #ffd8c9;
+  --navbar-color: #f16c29;
+  --text-color-gradient: linear-gradient(90deg, #ea4a0f, #943403, #9f3109);
+  --text-gradient: linear-gradient(90deg, #fd974e, #e9691f);
+  --btn-gradient: linear-gradient(90deg, #ee671b, #cd5b31, #993814);
+  --icon-3-gradient: linear-gradient(to right, #ff7221, #cd5b31);
+  --icon-4-gradient: linear-gradient(90deg, #ae4823, #ee671b);
+  --icon-5-gradient: linear-gradient(to bottom, #ae4823, #ee671b);
+  --icon-6-gradient: linear-gradient(90deg, #993e1d, #ee671b);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
 }
 
 /* Our Hero Section */
-.Hero-Section{
-    background-color: var(--main-color);
-    font-family: var(--body-font);
-    font-size: x-large;
-   margin-top: 8rem;
+.Hero-Section {
+  background-color: var(--main-color);
+  font-family: var(--body-font);
+  font-size: x-large;
+  margin-top: 8rem;
 }
 
-.Hero-Section .bg{
-    background-color: #ffe6d9;
+.Hero-Section .bg {
+  height: 100%;
+  position: relative;
+}
+.Hero-Section .hero-img {
+  width: 100%;
+  height: 100%;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 0.1rem solid #ebe9e9;
+  border-radius: 1.3rem;
+  position: absolute;
+  overflow: hidden;
+  z-index: 2;
+}
+.Hero-Section .hero-img img {
+  border-radius: 1.3rem;
+}
+.Hero-Section .bg-background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #ffe6d9;
   border: 0.1rem solid #ffe6d9;
   border-radius: 3rem;
   transform: rotate(5deg);
-  position: relative;
+  z-index: 1;
 }
-.Hero-Section .Hero-img{
-  position:absolute;
+.Hero-Section .Hero-img img {
+  display: block;
+  border: 0.1rem solid transparent;
+  border-radius: 3rem;
+  padding: 1.5rem 1.5rem;
+  background-color: #ffffff;
+  width: 85%;
+  margin: auto;
 }
-.Hero-Section .Hero-img img{
-    display: block;
-    border: 0.1rem solid transparent;
-    border-radius: 3rem;
-    padding: 1.5rem 1.5rem;
-    background-color: #ffffff;
-    width: 85%;
-    transform: rotate(-5deg);
-    margin: auto;
-}
-.Hero-Section .hero-phone-icon{
+.Hero-Section .hero-phone-icon {
+  width: 100px;
+  height: 100px;
   position: absolute;
-  bottom: 0;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: end;
-   z-index: 3;
+  bottom: -30px;
+  left: -30px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  background: var(--text-color-gradient);
+  border-radius: 1rem;
 }
-.Hero-Section .hero-phone-icon i{
-   padding: 1.5rem 1.5rem;
-    width: 5rem;
-    height: 5rem;
-    background: var(--text-color-gradient);
-    border-radius: 1rem;
+.Hero-Section .hero-phone-icon i {
+  /* background: var(--text-color-gradient); */
 }
-.Hero-Section .hero-code-icon i{
-   padding: 1.5rem 1.5rem;
-    width: 5rem;
-    height: 5rem;
-    background: var(--text-color-gradient);
-    border-radius: 1rem;
-}
-.Hero-Section .hero-code-icon{
+
+.Hero-Section .hero-code-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 1rem;
+  border: 1px solid #ef834b;
+  background: var(--text-color-gradient);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   position: absolute;
-  top: 0; 
-  right: 3rem;
-   z-index: 3;
+  top: -1rem;
+  right: -3rem;
+  z-index: 3;
 }
 
-
-
-
-
-
-
-.Hero-Section .card-1 .header-1{
-    width: fit-content;
-    background-color: #fceadc;
+.Hero-Section .card-1 .header-1 {
+  width: fit-content;
+  background-color: #fceadc;
 }
-.Hero-Section .card-1 .header-1 span,i,
-.Our-Services h2,.Our-Services h2 i{
-    color: #ef834b;
+.Hero-Section .card-1 .header-1 span,
+i,
+.Our-Services h2,
+.Our-Services h2 i {
+  color: #ef834b;
 }
-.Hero-Section .card-1 span.h1{
-    background:var(--text-color-gradient) ;
-      background-clip: text;
-      color:transparent;
+.Hero-Section .card-1 span.h1 {
+  background: var(--text-color-gradient);
+  background-clip: text;
+  color: transparent;
 }
-.Hero-Section .card-1 span.h2{
+.Hero-Section .card-1 span.h2 {
   color: var(--second-color);
 }
-.Hero-Section .card-1 span.h3{
-    background:var(--text-gradient) ;
-      background-clip: text;
-      color:transparent;
+.Hero-Section .card-1 span.h3 {
+  background: var(--text-gradient);
+  background-clip: text;
+  color: transparent;
 }
-.Hero-Section .card-1 .btn-1{
-    background:var(--btn-gradient) ;
-    border: 0.1rem solid var(--btn-gradient);
-    transition: all 0.5s ease-in-out;
+.Hero-Section .card-1 .btn-1 {
+  background: var(--btn-gradient);
+  border: 0.1rem solid var(--btn-gradient);
+  transition: all 0.5s ease-in-out;
 }
-.Hero-Section .card-1 .btn-1:hover{
-    transform:translateY(-5px);
-    box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
+.Hero-Section .card-1 .btn-1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
 }
-.Hero-Section .card-1 .btn-2{
-    border: 0.1rem solid gainsboro;
+.Hero-Section .card-1 .btn-2 {
+  border: 0.1rem solid gainsboro;
 }
-.Hero-Section .card-1 .btn-2 i{
-    color: rgb(10, 0, 0);
+.Hero-Section .card-1 .btn-2 i {
+  color: rgb(10, 0, 0);
 }
-.Hero-Section .card-1 .btn-2:hover{
-   border: 0.1rem solid #ef834b;
-   color: #ef834b;
+.Hero-Section .card-1 .btn-2:hover {
+  border: 0.1rem solid #ef834b;
+  color: #ef834b;
 }
 .Hero-Section .card-1 .btn-2:hover i,
 .Hero-Section .card-1 span.span,
-.Technology-Stack header h2{
-    color: #ef834b;
+.Technology-Stack header h2 {
+  color: #ef834b;
 }
 .background-shape {
   background-color: #ffe6d9;
@@ -135,555 +157,615 @@ font-face{
   height: 35rem;
   position: absolute;
 }
-.Hero-Section .card-2 img{
-width: 35rem;
+.Hero-Section .card-2 img {
+  width: 35rem;
   height: auto;
   display: block;
-    border: 0.1rem solid transparent;
-    border-radius: 3rem;
-    background-color: rgb(248, 247, 247);
-    max-width: 100%;
-    position: absolute;
+  border: 0.1rem solid transparent;
+  border-radius: 3rem;
+  background-color: rgb(248, 247, 247);
+  max-width: 100%;
+  position: absolute;
 }
 .Hero-Section .card-2 .icon-code {
-    padding: 1rem 1rem;
-    width: 5rem;
-    height: 5rem;
-    background: var(--text-gradient);
-    text-align: center;
-    border-radius: 1rem;
-    position: absolute;
-   
+  padding: 1rem 1rem;
+  width: 5rem;
+  height: 5rem;
+  background: var(--text-gradient);
+  text-align: center;
+  border-radius: 1rem;
+  position: absolute;
 }
 .Hero-Section .card-2 .icon-mobile {
-    padding: 1.5rem 1.5rem;
-    width: 5rem;
-    height: 5rem;
-    background:var(--btn-gradient) ;
-    text-align: center;
-    border-radius: 1rem;
-    position: absolute;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  background: var(--btn-gradient);
+  text-align: center;
+  border-radius: 1rem;
+  position: absolute;
+}
+
+.Hero-Section .transformation-digital {
+  background-color: #fcece1;
+  border-radius: 50px;
+  padding: 0.3rem 1.7rem;
+  display: inline-block;
+  font-size: 14px;
+  color: #ea580d;
+  font-weight: bold;
+}
+
+.Hero-Section .digital-solution span:nth-child(1) {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ad4006, #f49648, #c2410c);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.Hero-Section .digital-solution span:nth-child(2) {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #7c2d12);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.Hero-Section .digital-solution span:nth-child(3) {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #f68a36, #ee671b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-section-btn-container button {
+  padding: 0.9rem 1.5rem;
+  border-radius: 50px;
+  color: #fff;
+
+  border: 0.1rem solid var(--btn-gradient);
+  transition: all 0.5s ease-in-out;
+}
+
+.hero-section-btn-container button:nth-child(1) {
+  background: var(--btn-gradient);
+}
+.hero-section-btn-container button:nth-child(2) {
+  background-color: #fff;
+  color: #000;
+  border: 2px solid lightgray;
+}
+
+.hero-section-btn-container button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
 }
 /* Our Hero Section */
 
-
-
 /* Our Services Section */
-.Our-Services span.h4{
-    color: var(--second-color);
+#Services {
+  padding-top: 100px;
 }
 
-.Our-Services .services-card-1 .icon-1{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--btn-gradient);
-   background: var(--btn-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services span.h4 {
+  color: var(--second-color);
+}
+
+.Our-Services .services-card-1 .icon-1 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--btn-gradient);
+  background: var(--btn-gradient);
+  transition: all 0.3s ease-in-out;
 }
 .Our-Services .services-card-1,
 .Our-Services .services-card-2,
 .Our-Services .services-card-3,
 .Our-Services .services-card-4,
 .Our-Services .services-card-5,
-.Our-Services .services-card-6{
- transition: all 0.3s ease-in-out;
-    width: 100%;  
- height: 27rem;
- margin-top: 2rem;
+.Our-Services .services-card-6 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 27rem;
+  margin-top: 2rem;
 }
 .Our-Services .services-card-1:hover,
 .Our-Services .services-card-2:hover,
 .Our-Services .services-card-3:hover,
 .Our-Services .services-card-4:hover,
 .Our-Services .services-card-5:hover,
-.Our-Services .services-card-6:hover{
-    transform: translateY(-0.3rem);
-    box-shadow: 0.2rem 0.2rem 1rem #fceadc;
+.Our-Services .services-card-6:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: 0.2rem 0.2rem 1rem #fceadc;
 }
 .Our-Services .services-card-1:hover .icon-1,
 .Our-Services .services-card-2:hover .icon-2,
 .Our-Services .services-card-3:hover .icon-3,
 .Our-Services .services-card-4:hover .icon-4,
 .Our-Services .services-card-5:hover .icon-5,
-.Our-Services .services-card-6:hover .icon-6{
-    transform: scale(1.1);
-    background-color: rgb(255, 254, 254);
+.Our-Services .services-card-6:hover .icon-6 {
+  transform: scale(1.1);
+  background-color: rgb(255, 254, 254);
 }
-.Our-Services .services-card-2 .icon-2{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--text-gradient);
-   background: var(--text-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services .services-card-2 .icon-2 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--text-gradient);
+  background: var(--text-gradient);
+  transition: all 0.3s ease-in-out;
 }
-.Our-Services .services-card-3 .icon-3{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--icon-3-gradient);
-   background: var(--icon-3-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services .services-card-3 .icon-3 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--icon-3-gradient);
+  background: var(--icon-3-gradient);
+  transition: all 0.3s ease-in-out;
 }
-.Our-Services .services-card-4 .icon-4{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--icon-4-gradient);
-   background: var(--icon-4-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services .services-card-4 .icon-4 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--icon-4-gradient);
+  background: var(--icon-4-gradient);
+  transition: all 0.3s ease-in-out;
 }
-.Our-Services .services-card-5 .icon-5{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--icon-5-gradient);
-   background: var(--icon-5-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services .services-card-5 .icon-5 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--icon-5-gradient);
+  background: var(--icon-5-gradient);
+  transition: all 0.3s ease-in-out;
 }
-.Our-Services .services-card-6 .icon-6{
-   width: 5rem;
-   height: 5rem;
-   padding: 1.5rem 1rem ;
-   text-align: center;
-   border-radius: 25%;
-   border: 0.1rem solid  var(--icon-6-gradient);
-   background: var(--icon-6-gradient);
-    transition: all 0.3s ease-in-out;
+.Our-Services .services-card-6 .icon-6 {
+  width: 5rem;
+  height: 5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-radius: 25%;
+  border: 0.1rem solid var(--icon-6-gradient);
+  background: var(--icon-6-gradient);
+  transition: all 0.3s ease-in-out;
 }
 .Our-Services .services-card-1 .icon-span,
 .Our-Services .services-card-2 .icon-span,
-.Our-Services .services-card-3 .icon-span
-,.Our-Services .services-card-4 .icon-span,
+.Our-Services .services-card-3 .icon-span,
+.Our-Services .services-card-4 .icon-span,
 .Our-Services .services-card-5 .icon-span,
-.Our-Services .services-card-6 .icon-span{
+.Our-Services .services-card-6 .icon-span {
   color: #ef834b;
-   transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 .Our-Services .services-card-1:hover .icon-span i,
 .Our-Services .services-card-2:hover .icon-span i,
-.Our-Services .services-card-3:hover .icon-span i
-,.Our-Services .services-card-4:hover .icon-span i,
+.Our-Services .services-card-3:hover .icon-span i,
+.Our-Services .services-card-4:hover .icon-span i,
 .Our-Services .services-card-5:hover .icon-span i,
-.Our-Services .services-card-6:hover .icon-span i{
-    transform: translateX(0.3rem);
+.Our-Services .services-card-6:hover .icon-span i {
+  transform: translateX(0.3rem);
 }
 .Technology-Stack header h3 .span-brown,
-.Our-Services header h3 .span-brown{
-    color:var(--second-color);
+.Our-Services header h3 .span-brown {
+  color: var(--second-color);
 }
 .Technology-Stack header h3 .span-gradient,
-.Our-Services header h3 .span-gradient{
-    background: var(--btn-gradient);
-      background-clip: text;
-      color:transparent;
+.Our-Services header h3 .span-gradient {
+  background: var(--btn-gradient);
+  background-clip: text;
+  color: transparent;
 }
 /* Our Technology Section */
 .Technology-Stack .tab-content header h4,
-.Technology-Stack .tab-content .h5{
-    color:var(--second-color);
+.Technology-Stack .tab-content .h5 {
+  color: var(--second-color);
 }
-.Technology-Stack .tab-content .Technology-card-1{
-     background-color: #deecfe;
+.Technology-Stack .tab-content .Technology-card-1 {
+  background-color: #deecfe;
   border: 0.1rem solid #deecfe;
 }
-.Technology-Stack .tab-content .Technology-card-2{
-     background-color: #f5f6f8;
+.Technology-Stack .tab-content .Technology-card-2 {
+  background-color: #f5f6f8;
   border: 0.1rem solid #f5f6f8;
 }
-.Technology-Stack .tab-content .Technology-card-3{
-     background-color: #e7fdee;
+.Technology-Stack .tab-content .Technology-card-3 {
+  background-color: #e7fdee;
   border: 0.1rem solid #e7fdee;
 }
-.Technology-Stack .tab-content .Technology-card-4{
-     background-color: #fff2e1;
+.Technology-Stack .tab-content .Technology-card-4 {
+  background-color: #fff2e1;
   border: 0.1rem solid #fff2e1;
 }
-.Technology-Stack .tab-content .Technology-card-5{
-     background-color: #e0fcff;
+.Technology-Stack .tab-content .Technology-card-5 {
+  background-color: #e0fcff;
   border: 0.1rem solid #e0fcff;
 }
-.Technology-Stack .tab-content .Technology-card-6{
-     background-color: #f6efff;
+.Technology-Stack .tab-content .Technology-card-6 {
+  background-color: #f6efff;
   border: 0.1rem solid #f6efff;
 }
-.Technology-Stack .tab-content .Technology-card-1 .span-1{
-    border: 0.1rem solid #d0e4ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #3848be;
-    background-color:#d0e4ff ;
+.Technology-Stack .tab-content .Technology-card-1 .span-1 {
+  border: 0.1rem solid #d0e4ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #3848be;
+  background-color: #d0e4ff;
 }
-.Technology-Stack .tab-content .Technology-card-2 .span-2{
-    border: 0.1rem solid #eaeaec;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    background-color:#eaeaec ;
+.Technology-Stack .tab-content .Technology-card-2 .span-2 {
+  border: 0.1rem solid #eaeaec;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  background-color: #eaeaec;
 }
-.Technology-Stack .tab-content .Technology-card-3 .span-3{
-    border: 0.1rem solid #dbfce7;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #59a782;
-    background-color:#dbfce7 ;
+.Technology-Stack .tab-content .Technology-card-3 .span-3 {
+  border: 0.1rem solid #dbfce7;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #59a782;
+  background-color: #dbfce7;
 }
-.Technology-Stack .tab-content .Technology-card-4 .span-4{
-    border: 0.1rem solid #ffedd4;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #c3754f;
-    background-color:#ffedd4 ;
+.Technology-Stack .tab-content .Technology-card-4 .span-4 {
+  border: 0.1rem solid #ffedd4;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #c3754f;
+  background-color: #ffedd4;
 }
-.Technology-Stack .tab-content .Technology-card-5 .span-5{
-    border: 0.1rem solid #cefafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #629799;
-    background-color:#cefafe ;
+.Technology-Stack .tab-content .Technology-card-5 .span-5 {
+  border: 0.1rem solid #cefafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #629799;
+  background-color: #cefafe;
 }
-.Technology-Stack .tab-content .Technology-card-6 .span-6{
-    border: 0.1rem solid #f3e8ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #7117b6;
-    background-color:#f3e8ff ;
+.Technology-Stack .tab-content .Technology-card-6 .span-6 {
+  border: 0.1rem solid #f3e8ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #7117b6;
+  background-color: #f3e8ff;
 }
-.Technology-Stack .tab-content .Technology-card-1 img{
+.Technology-Stack .tab-content .Technology-card-1 img {
   background-color: #2b7fff;
   border: 0.1rem solid #2b7fff;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
-.Technology-Stack .tab-content .Technology-card-2 .Next{
-      background-color: #000000;
+.Technology-Stack .tab-content .Technology-card-2 .Next {
+  background-color: #000000;
   border: 0.1rem solid #000000;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
-.Technology-Stack .tab-content .Technology-card-3 i{
+.Technology-Stack .tab-content .Technology-card-3 i {
   background-color: #00c951;
   border: 0.1rem solid #00c951;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
-.Technology-Stack .tab-content .Technology-card-4 i{
+.Technology-Stack .tab-content .Technology-card-4 i {
   background-color: #ff6900;
   border: 0.1rem solid #ff6900;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
-.Technology-Stack .tab-content .Technology-card-5 img{
+.Technology-Stack .tab-content .Technology-card-5 img {
   background-color: #00b8db;
   border: 0.1rem solid #00b8db;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
-.Technology-Stack .tab-content .Technology-card-6 i{
+.Technology-Stack .tab-content .Technology-card-6 i {
   background-color: #ad46ff;
   border: 0.1rem solid #ad46ff;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-1,
 .Technology-Stack .tab-content .Technology-card-2,
 .Technology-Stack .tab-content .Technology-card-3,
 .Technology-Stack .tab-content .Technology-card-4,
 .Technology-Stack .tab-content .Technology-card-5,
-.Technology-Stack .tab-content .Technology-card-6{
- transition: all 0.3s ease-in-out;
-    width: 100%;  
- height: 22rem;
- margin-top: 2rem;
+.Technology-Stack .tab-content .Technology-card-6 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 22rem;
+  margin-top: 2rem;
 }
 .Technology-Stack .tab-content .Technology-card-1:hover,
 .Technology-Stack .tab-content .Technology-card-2:hover,
 .Technology-Stack .tab-content .Technology-card-3:hover,
 .Technology-Stack .tab-content .Technology-card-4:hover,
 .Technology-Stack .tab-content .Technology-card-5:hover,
-.Technology-Stack .tab-content .Technology-card-6:hover{
+.Technology-Stack .tab-content .Technology-card-6:hover {
   transform: translateY(-0.3rem);
-    box-shadow: 0.2rem 0.2rem 0.5rem #b7b7b7;
+  box-shadow: 0.2rem 0.2rem 0.5rem #b7b7b7;
 }
 .Technology-Stack .tab-content .Technology-card-7 {
-    background-color: #e6fced;
+  background-color: #e6fced;
 }
-.Technology-Stack .tab-content .Technology-card-7 .span-7{
-    border: 0.1rem solid #dbfce7;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #59a782;
-    background-color:#dbfce7 ;
+.Technology-Stack .tab-content .Technology-card-7 .span-7 {
+  border: 0.1rem solid #dbfce7;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #59a782;
+  background-color: #dbfce7;
 }
-.Technology-Stack .tab-content .Technology-card-7 i{
+.Technology-Stack .tab-content .Technology-card-7 i {
   background-color: #00a63e;
   border: 0.1rem solid #00a63e;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-8 {
-    background-color: #e7f1fe;
+  background-color: #e7f1fe;
 }
-.Technology-Stack .tab-content .Technology-card-8 .span-8{
-     border: 0.1rem solid #d0e4ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #3848be;
-    background-color:#d0e4ff ;
+.Technology-Stack .tab-content .Technology-card-8 .span-8 {
+  border: 0.1rem solid #d0e4ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #3848be;
+  background-color: #d0e4ff;
 }
-.Technology-Stack .tab-content .Technology-card-8 i{
+.Technology-Stack .tab-content .Technology-card-8 i {
   background-color: #155dfc;
   border: 0.1rem solid #155dfc;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-9 {
-    background-color: #feeaea;
+  background-color: #feeaea;
 }
-.Technology-Stack .tab-content .Technology-card-9 .span-9{
-     border: 0.1rem solid #ffe2e2;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #a10712;
-    background-color:#ffe2e2 ;
+.Technology-Stack .tab-content .Technology-card-9 .span-9 {
+  border: 0.1rem solid #ffe2e2;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #a10712;
+  background-color: #ffe2e2;
 }
-.Technology-Stack .tab-content .Technology-card-9 .GO{
+.Technology-Stack .tab-content .Technology-card-9 .GO {
   background-color: #e7000b;
   border: 0.1rem solid #e7000b;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-10 {
-    background-color: #f7efff;
+  background-color: #f7efff;
 }
-.Technology-Stack .tab-content .Technology-card-10 .span-10{
-     border: 0.1rem solid #f3e8ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #9810fa;
-    background-color:#f3e8ff ;
+.Technology-Stack .tab-content .Technology-card-10 .span-10 {
+  border: 0.1rem solid #f3e8ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #9810fa;
+  background-color: #f3e8ff;
 }
-.Technology-Stack .tab-content .Technology-card-10 i{
+.Technology-Stack .tab-content .Technology-card-10 i {
   background-color: #9810fa;
   border: 0.1rem solid #9810fa;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-11 {
-    background-color: #e9eeff;
+  background-color: #e9eeff;
 }
-.Technology-Stack .tab-content .Technology-card-11 .span-11{
-     border: 0.1rem solid #e0e7ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #5b3db3;
-    background-color:#e0e7ff ;
+.Technology-Stack .tab-content .Technology-card-11 .span-11 {
+  border: 0.1rem solid #e0e7ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #5b3db3;
+  background-color: #e0e7ff;
 }
-.Technology-Stack .tab-content .Technology-card-11 .Net{
+.Technology-Stack .tab-content .Technology-card-11 .Net {
   background-color: #4f39f6;
   border: 0.1rem solid #4f39f6;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-12 {
-    background-color: #e6fdf7;
+  background-color: #e6fdf7;
 }
-.Technology-Stack .tab-content .Technology-card-12 .span-12{
-     border: 0.1rem solid #cbfbf1;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #348073;
-    background-color:#cbfbf1 ;
+.Technology-Stack .tab-content .Technology-card-12 .span-12 {
+  border: 0.1rem solid #cbfbf1;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #348073;
+  background-color: #cbfbf1;
 }
-.Technology-Stack .tab-content .Technology-card-12 i{
+.Technology-Stack .tab-content .Technology-card-12 i {
   background-color: #009689;
   border: 0.1rem solid #009689;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-7,
 .Technology-Stack .tab-content .Technology-card-8,
 .Technology-Stack .tab-content .Technology-card-9,
 .Technology-Stack .tab-content .Technology-card-10,
 .Technology-Stack .tab-content .Technology-card-11,
-.Technology-Stack .tab-content .Technology-card-12{
- transition: all 0.3s ease-in-out;
-     width: 100%;  
- height: 22rem;
- margin-top: 2rem;
+.Technology-Stack .tab-content .Technology-card-12 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 22rem;
+  margin-top: 2rem;
 }
 .Technology-Stack .tab-content .Technology-card-7:hover,
 .Technology-Stack .tab-content .Technology-card-8:hover,
 .Technology-Stack .tab-content .Technology-card-9:hover,
 .Technology-Stack .tab-content .Technology-card-10:hover,
 .Technology-Stack .tab-content .Technology-card-11:hover,
-.Technology-Stack .tab-content .Technology-card-12:hover{
+.Technology-Stack .tab-content .Technology-card-12:hover {
   transform: translateY(-0.3rem);
-    box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
+  box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
 }
 .Technology-Stack .tab-content .Technology-card-13 {
-    background-color: #e8f2ff;
+  background-color: #e8f2ff;
 }
-.Technology-Stack .tab-content .Technology-card-13 .span-13{
-    border: 0.1rem solid #dbeafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #2d6fd6;
-    background-color:#dbeafe ;
+.Technology-Stack .tab-content .Technology-card-13 .span-13 {
+  border: 0.1rem solid #dbeafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #2d6fd6;
+  background-color: #dbeafe;
 }
-.Technology-Stack .tab-content .Technology-card-13 i{
+.Technology-Stack .tab-content .Technology-card-13 i {
   background-color: #2b7fff;
   border: 0.1rem solid #2b7fff;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-14 {
-    background-color: #dffcfe;
+  background-color: #dffcfe;
 }
-.Technology-Stack .tab-content .Technology-card-14 .span-14{
-    border: 0.1rem solid #cefafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #1a84a7;
-    background-color:#cefafe ;
+.Technology-Stack .tab-content .Technology-card-14 .span-14 {
+  border: 0.1rem solid #cefafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #1a84a7;
+  background-color: #cefafe;
 }
-.Technology-Stack .tab-content .Technology-card-14 i{
+.Technology-Stack .tab-content .Technology-card-14 i {
   background-color: #00b8db;
   border: 0.1rem solid #00b8db;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-15 {
-    background-color: #f6f7f9;
+  background-color: #f6f7f9;
 }
-.Technology-Stack .tab-content .Technology-card-15 .span-15{
-    border: 0.1rem solid #f3f4f6;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #364153;
-    background-color:#f3f4f6 ;
+.Technology-Stack .tab-content .Technology-card-15 .span-15 {
+  border: 0.1rem solid #f3f4f6;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #364153;
+  background-color: #f3f4f6;
 }
-.Technology-Stack .tab-content .Technology-card-15 i{
+.Technology-Stack .tab-content .Technology-card-15 i {
   background-color: #364153;
   border: 0.1rem solid #364153;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-16 {
-    background-color: #e4fcec;
+  background-color: #e4fcec;
 }
-.Technology-Stack .tab-content .Technology-card-16 .span-16{
-    border: 0.1rem solid #dbfce7;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #00a63e;
-    background-color:#dbfce7 ;
+.Technology-Stack .tab-content .Technology-card-16 .span-16 {
+  border: 0.1rem solid #dbfce7;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #00a63e;
+  background-color: #dbfce7;
 }
-.Technology-Stack .tab-content .Technology-card-16 i{
+.Technology-Stack .tab-content .Technology-card-16 i {
   background-color: #00a63e;
   border: 0.1rem solid #00a63e;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-17 {
-    background-color: #f7f0ff;
+  background-color: #f7f0ff;
 }
-.Technology-Stack .tab-content .Technology-card-17 .span-17{
-    border: 0.1rem solid #f3e8ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #8526b4;
-    background-color:#f3e8ff ;
+.Technology-Stack .tab-content .Technology-card-17 .span-17 {
+  border: 0.1rem solid #f3e8ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #8526b4;
+  background-color: #f3e8ff;
 }
-.Technology-Stack .tab-content .Technology-card-17 i{
+.Technology-Stack .tab-content .Technology-card-17 i {
   background-color: #9810fa;
   border: 0.1rem solid #9810fa;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-18 {
-    background-color: #fff3e3;
+  background-color: #fff3e3;
 }
-.Technology-Stack .tab-content .Technology-card-18 .span-18{
-    border: 0.1rem solid #ffedd4;
-    border-radius: 3rem;
-    padding-inline: 0.3rem;
-    color: #ac5031;
-    background-color:#ffedd4 ;
+.Technology-Stack .tab-content .Technology-card-18 .span-18 {
+  border: 0.1rem solid #ffedd4;
+  border-radius: 3rem;
+  padding-inline: 0.3rem;
+  color: #ac5031;
+  background-color: #ffedd4;
 }
-.Technology-Stack .tab-content .Technology-card-18 i{
+.Technology-Stack .tab-content .Technology-card-18 i {
   background-color: #f54a00;
   border: 0.1rem solid #f54a00;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 
 .Technology-Stack .tab-content .Technology-card-13,
@@ -691,348 +773,348 @@ margin-block: 1rem;
 .Technology-Stack .tab-content .Technology-card-15,
 .Technology-Stack .tab-content .Technology-card-16,
 .Technology-Stack .tab-content .Technology-card-17,
-.Technology-Stack .tab-content .Technology-card-18{
- transition: all 0.3s ease-in-out;
-    width: 100%;  
- height: 20rem;
- margin-top: 2rem;
+.Technology-Stack .tab-content .Technology-card-18 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 20rem;
+  margin-top: 2rem;
 }
 .Technology-Stack .tab-content .Technology-card-13:hover,
 .Technology-Stack .tab-content .Technology-card-14:hover,
 .Technology-Stack .tab-content .Technology-card-15:hover,
 .Technology-Stack .tab-content .Technology-card-16:hover,
 .Technology-Stack .tab-content .Technology-card-17:hover,
-.Technology-Stack .tab-content .Technology-card-18:hover{
+.Technology-Stack .tab-content .Technology-card-18:hover {
   transform: translateY(-0.3rem);
-    box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
+  box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
 }
 .Technology-Stack .tab-content .Technology-card-19 {
-    background-color: #fff3e3;
+  background-color: #fff3e3;
 }
-.Technology-Stack .tab-content .Technology-card-19 .span-19{
-    border: 0.1rem solid #ffedd4;
-    border-radius: 3rem;
-    padding-inline: 0.3rem;
-    color: #ac5031;
-    background-color:#ffedd4 ;
+.Technology-Stack .tab-content .Technology-card-19 .span-19 {
+  border: 0.1rem solid #ffedd4;
+  border-radius: 3rem;
+  padding-inline: 0.3rem;
+  color: #ac5031;
+  background-color: #ffedd4;
 }
-.Technology-Stack .tab-content .Technology-card-19 i{
+.Technology-Stack .tab-content .Technology-card-19 i {
   background-color: #f54a00;
   border: 0.1rem solid #f54a00;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-20 {
-    background-color: #e8f2ff;
+  background-color: #e8f2ff;
 }
-.Technology-Stack .tab-content .Technology-card-20 .span-20{
-    border: 0.1rem solid #dbeafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #2d6fd6;
-    background-color:#dbeafe ;
+.Technology-Stack .tab-content .Technology-card-20 .span-20 {
+  border: 0.1rem solid #dbeafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #2d6fd6;
+  background-color: #dbeafe;
 }
-.Technology-Stack .tab-content .Technology-card-20 i{
+.Technology-Stack .tab-content .Technology-card-20 i {
   background-color: #2b7fff;
   border: 0.1rem solid #2b7fff;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-21 {
-    background-color: #feeaea;
+  background-color: #feeaea;
 }
-.Technology-Stack .tab-content .Technology-card-21 .span-21{
-     border: 0.1rem solid #ffe2e2;
-    border-radius: 3rem;
-    color: #a10712;
-    background-color:#ffe2e2 ;
+.Technology-Stack .tab-content .Technology-card-21 .span-21 {
+  border: 0.1rem solid #ffe2e2;
+  border-radius: 3rem;
+  color: #a10712;
+  background-color: #ffe2e2;
 }
-.Technology-Stack .tab-content .Technology-card-21 i{
+.Technology-Stack .tab-content .Technology-card-21 i {
   background-color: #e7000b;
   border: 0.1rem solid #e7000b;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-22 {
-    background-color: #e8f2ff;
+  background-color: #e8f2ff;
 }
-.Technology-Stack .tab-content .Technology-card-22 .span-22{
-    border: 0.1rem solid #dbeafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #2d6fd6;
-    background-color:#dbeafe ;
+.Technology-Stack .tab-content .Technology-card-22 .span-22 {
+  border: 0.1rem solid #dbeafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #2d6fd6;
+  background-color: #dbeafe;
 }
-.Technology-Stack .tab-content .Technology-card-22 i{
+.Technology-Stack .tab-content .Technology-card-22 i {
   background-color: #2b7fff;
   border: 0.1rem solid #2b7fff;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-23 {
-    background-color: #f7f0ff;
+  background-color: #f7f0ff;
 }
-.Technology-Stack .tab-content .Technology-card-23 .span-23{
-    border: 0.1rem solid #f3e8ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #8526b4;
-    background-color:#f3e8ff ;
+.Technology-Stack .tab-content .Technology-card-23 .span-23 {
+  border: 0.1rem solid #f3e8ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #8526b4;
+  background-color: #f3e8ff;
 }
-.Technology-Stack .tab-content .Technology-card-23 .k{
+.Technology-Stack .tab-content .Technology-card-23 .k {
   background-color: #9810fa;
   border: 0.1rem solid #9810fa;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-24 {
-    background-color: #f6f7f9;
+  background-color: #f6f7f9;
 }
-.Technology-Stack .tab-content .Technology-card-24 .span-24{
-    border: 0.1rem solid #f3f4f6;
-    border-radius: 3rem;
-    color: #364153;
-    background-color:#f3f4f6 ;
+.Technology-Stack .tab-content .Technology-card-24 .span-24 {
+  border: 0.1rem solid #f3f4f6;
+  border-radius: 3rem;
+  color: #364153;
+  background-color: #f3f4f6;
 }
-.Technology-Stack .tab-content .Technology-card-24 i{
+.Technology-Stack .tab-content .Technology-card-24 i {
   background-color: #364153;
   border: 0.1rem solid #364153;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-19,
 .Technology-Stack .tab-content .Technology-card-20,
 .Technology-Stack .tab-content .Technology-card-21,
 .Technology-Stack .tab-content .Technology-card-22,
 .Technology-Stack .tab-content .Technology-card-23,
-.Technology-Stack .tab-content .Technology-card-24{
- transition: all 0.3s ease-in-out;
-   width: 100%;  
- height: 21rem;
- margin-top: 2rem;
+.Technology-Stack .tab-content .Technology-card-24 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 21rem;
+  margin-top: 2rem;
 }
 .Technology-Stack .tab-content .Technology-card-19:hover,
 .Technology-Stack .tab-content .Technology-card-20:hover,
 .Technology-Stack .tab-content .Technology-card-21:hover,
 .Technology-Stack .tab-content .Technology-card-22:hover,
 .Technology-Stack .tab-content .Technology-card-23:hover,
-.Technology-Stack .tab-content .Technology-card-24:hover{
+.Technology-Stack .tab-content .Technology-card-24:hover {
   transform: translateY(-0.3rem);
-    box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
+  box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
 }
 
 .Technology-Stack .tab-content .Technology-card-25 {
-    background-color: #e8f2ff;
+  background-color: #e8f2ff;
 }
-.Technology-Stack .tab-content .Technology-card-25 .span-25{
-    border: 0.1rem solid #dbeafe;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #2d6fd6;
-    background-color:#dbeafe ;
+.Technology-Stack .tab-content .Technology-card-25 .span-25 {
+  border: 0.1rem solid #dbeafe;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #2d6fd6;
+  background-color: #dbeafe;
 }
-.Technology-Stack .tab-content .Technology-card-25 i{
+.Technology-Stack .tab-content .Technology-card-25 i {
   background-color: #0851bf;
   border: 0.1rem solid #0851bf;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-26 {
-    background-color: #e4fcec;
+  background-color: #e4fcec;
 }
-.Technology-Stack .tab-content .Technology-card-26 .span-26{
-    border: 0.1rem solid #dbfce7;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #00a63e;
-    background-color:#dbfce7 ;
+.Technology-Stack .tab-content .Technology-card-26 .span-26 {
+  border: 0.1rem solid #dbfce7;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #00a63e;
+  background-color: #dbfce7;
 }
-.Technology-Stack .tab-content .Technology-card-26 .Mongo{
+.Technology-Stack .tab-content .Technology-card-26 .Mongo {
   background-color: #00a63e;
   border: 0.1rem solid #00a63e;
   border-radius: 25%;
-padding: 1.5rem 0.8rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 0.8rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 .Technology-Stack .tab-content .Technology-card-27 {
-    background-color: #feeaea;
+  background-color: #feeaea;
 }
-.Technology-Stack .tab-content .Technology-card-27 .span-27{
-     border: 0.1rem solid #ffe2e2;
-    border-radius: 3rem;
-    color: #a10712;
-    background-color:#ffe2e2 ;
+.Technology-Stack .tab-content .Technology-card-27 .span-27 {
+  border: 0.1rem solid #ffe2e2;
+  border-radius: 3rem;
+  color: #a10712;
+  background-color: #ffe2e2;
 }
-.Technology-Stack .tab-content .Technology-card-27 i{
+.Technology-Stack .tab-content .Technology-card-27 i {
   background-color: #e7000b;
   border: 0.1rem solid #e7000b;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-28 {
-    background-color: #fefbd6;
+  background-color: #fefbd6;
 }
-.Technology-Stack .tab-content .Technology-card-28 .span-28{
-     border: 0.1rem solid #fef9c2;
-    border-radius: 3rem;
-    color: #a66317;
-    background-color:#fef9c2 ;
+.Technology-Stack .tab-content .Technology-card-28 .span-28 {
+  border: 0.1rem solid #fef9c2;
+  border-radius: 3rem;
+  color: #a66317;
+  background-color: #fef9c2;
 }
-.Technology-Stack .tab-content .Technology-card-28 i{
+.Technology-Stack .tab-content .Technology-card-28 i {
   background-color: #d08700;
   border: 0.1rem solid #d08700;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-29 {
-    background-color: #f7f0ff;
+  background-color: #f7f0ff;
 }
-.Technology-Stack .tab-content .Technology-card-29 .span-29{
-    border: 0.1rem solid #f3e8ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #8526b4;
-    background-color:#f3e8ff ;
+.Technology-Stack .tab-content .Technology-card-29 .span-29 {
+  border: 0.1rem solid #f3e8ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #8526b4;
+  background-color: #f3e8ff;
 }
-.Technology-Stack .tab-content .Technology-card-29 i{
+.Technology-Stack .tab-content .Technology-card-29 i {
   background-color: #9810fa;
   border: 0.1rem solid #9810fa;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
 }
 
 .Technology-Stack .tab-content .Technology-card-30 {
-    background-color: #e9eeff;
+  background-color: #e9eeff;
 }
-.Technology-Stack .tab-content .Technology-card-30 .span-30{
-     border: 0.1rem solid #e0e7ff;
-    border-radius: 3rem;
-    padding-inline: 0.5rem;
-    color: #5b3db3;
-    background-color:#e0e7ff ;
+.Technology-Stack .tab-content .Technology-card-30 .span-30 {
+  border: 0.1rem solid #e0e7ff;
+  border-radius: 3rem;
+  padding-inline: 0.5rem;
+  color: #5b3db3;
+  background-color: #e0e7ff;
 }
-.Technology-Stack .tab-content .Technology-card-30 i{
+.Technology-Stack .tab-content .Technology-card-30 i {
   background-color: #4f39f6;
   border: 0.1rem solid #4f39f6;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 5rem;
-height: 5rem;
-margin-block: 1rem;
-color: #fffdfb;
+  padding: 1.5rem 1.5rem;
+  width: 5rem;
+  height: 5rem;
+  margin-block: 1rem;
+  color: #fffdfb;
 }
 .Technology-Stack .tab-content .Technology-card-25,
 .Technology-Stack .tab-content .Technology-card-26,
 .Technology-Stack .tab-content .Technology-card-27,
 .Technology-Stack .tab-content .Technology-card-28,
 .Technology-Stack .tab-content .Technology-card-29,
-.Technology-Stack .tab-content .Technology-card-30{
- transition: all 0.3s ease-in-out;
-   width: 100%;  
- height: 20rem;
- margin-top: 2rem;
+.Technology-Stack .tab-content .Technology-card-30 {
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  height: 20rem;
+  margin-top: 2rem;
 }
 .Technology-Stack .tab-content .Technology-card-25:hover,
 .Technology-Stack .tab-content .Technology-card-26:hover,
 .Technology-Stack .tab-content .Technology-card-27:hover,
 .Technology-Stack .tab-content .Technology-card-28:hover,
 .Technology-Stack .tab-content .Technology-card-29:hover,
-.Technology-Stack .tab-content .Technology-card-30:hover{
+.Technology-Stack .tab-content .Technology-card-30:hover {
   transform: translateY(-0.3rem);
-    box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
+  box-shadow: 0.1rem 0.1rem 0.5rem #b7b7b7;
 }
 /* Our Testimonials Section */
-.Client-Testimonials{
-    background-color: #fcf9f5;
+.Client-Testimonials {
+  background-color: #fcf9f5;
 }
-.Client-Testimonials header{
-    padding-top: 5rem;
-    padding-bottom: 2rem;
+.Client-Testimonials header {
+  padding-top: 5rem;
+  padding-bottom: 2rem;
 }
-.Client-Testimonials h2.h6{
+.Client-Testimonials h2.h6 {
   color: #ef834b;
 }
 .Client-Testimonials h3 .What-Our,
-.Transform header h3 .Frequently-Asked{
-    color: var(--second-color);
+.Transform header h3 .Frequently-Asked {
+  color: var(--second-color);
 }
 .Client-Testimonials h3 .span-gradient,
-.Transform header h3 .span-gradient{
-    background: var(--text-color-gradient);
-     background-clip: text;
-      color:transparent;
+.Transform header h3 .span-gradient {
+  background: var(--text-color-gradient);
+  background-clip: text;
+  color: transparent;
 }
-.Client-Testimonials img{
-    padding: 0.1rem 0.1rem;
-    border-radius: 50%;
-   width: 5rem;
-   height: 5rem;
-   border: 0.1rem solid #ef834b ;
+.Client-Testimonials img {
+  padding: 0.1rem 0.1rem;
+  border-radius: 50%;
+  width: 5rem;
+  height: 5rem;
+  border: 0.1rem solid #ef834b;
 }
 .Client-Testimonials .Testimonials-card-1 .client-span,
 .Client-Testimonials .Testimonials-card-2 .client-span,
 .Client-Testimonials .Testimonials-card-3 .client-span,
-.Client-Testimonials .Testimonials-card-4 .client-span{
-   background: var(--text-color-gradient);
-     background-clip: text;
-      color:transparent;
+.Client-Testimonials .Testimonials-card-4 .client-span {
+  background: var(--text-color-gradient);
+  background-clip: text;
+  color: transparent;
 }
 .Client-Testimonials .Testimonials-card-1 .Testimonials-icon i,
 .Client-Testimonials .Testimonials-card-2 .Testimonials-icon i,
 .Client-Testimonials .Testimonials-card-3 .Testimonials-icon i,
-.Client-Testimonials .Testimonials-card-4 .Testimonials-icon i{
-     background-color: #fceee7;
+.Client-Testimonials .Testimonials-card-4 .Testimonials-icon i {
+  background-color: #fceee7;
   border: 0.1rem solid #fceee7;
   border-radius: 25%;
-padding: 1rem 1rem;
-width: 3rem;
-height: 3rem;
-position: relative;
-top: -1rem;
+  padding: 1rem 1rem;
+  width: 3rem;
+  height: 3rem;
+  position: relative;
+  top: -1rem;
 }
- .carousel-indicators  [data-bs-target]{
- width: 0.5rem;
- height: 0.5rem;
- border: 0.1rem solid transparent;
- border-radius: 50%;
- background-color: #f16b29;
+.carousel-indicators [data-bs-target] {
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 0.1rem solid transparent;
+  border-radius: 50%;
+  background-color: #f16b29;
 }
-.carousel-indicators [data-bs-target]:hover{
+.carousel-indicators [data-bs-target]:hover {
   width: 2rem;
   border-radius: 3rem;
 }
@@ -1040,185 +1122,189 @@ top: -1rem;
   bottom: -20%;
 }
 /* Our Questions Section */
-.Questions .accordion{
-    margin: 0 auto;
+.Questions .accordion {
+  margin: 0 auto;
 }
-.Questions .accordion .accordion-item span{
-    color: var(--second-color);
-    font-weight: bold;
+.Questions .accordion .accordion-item span {
+  color: var(--second-color);
+  font-weight: bold;
 }
 .accordion .accordion-item .accordion-button {
   padding: 2rem 2rem;
 }
-.accordion .accordion-item .accordion-button:focus{
-    border: 1px solid #f16b29 ;
-    box-shadow: 0.1rem 0.1rem 0.1rem #f16b29;
+.accordion-button {
+  border: 0.5px solid #d8d5d5;
 }
-.accordion .accordion-item:hover{
- border: 1px solid #f16b29 ;
+.accordion .accordion-item .accordion-button:focus {
+  border: 1px solid #f16b29;
+  box-shadow: 0.1rem 0.1rem 0.1rem #f16b29;
 }
-.accordion .accordion-item .accordion-button:not(.collapsed){
-    background-color: rgb(252, 252, 252);
+.accordion .accordion-item:hover {
+  border: 1px solid #f16b29;
 }
-.Questions header h2 span{
-    color:#f16b29 ;
-     border: 0.1rem solid #fceee6;
-    border-radius: 2rem;
-    background-color:#fceee6 ;
-    padding-inline: 1rem;
+.accordion .accordion-item .accordion-button:not(.collapsed) {
+  background-color: rgb(252, 252, 252);
 }
-.Questions header h2 i{
-    font-size: 0.8rem;
+.Questions header h2 span {
+  color: #f16b29;
+  border: 0.1rem solid #fceee6;
+  border-radius: 2rem;
+  background-color: #fceee6;
+  padding-inline: 1rem;
+}
+.Questions header h2 i {
+  font-size: 0.8rem;
   border-radius: 50%;
   border: 0.1rem solid #f16b29;
   padding: 0.1rem 0.1rem;
   background-color: #f16b29;
 }
 .Questions header h3 .Frequently-Asked,
-.Transform .right-form h4{
-    color: var(--second-color);
-
+.Transform .right-form h4 {
+  color: var(--second-color);
 }
-.Questions header h3 .span-gradient{
-    background: var(--text-color-gradient);
-     background-clip: text;
-      color:transparent;
+.Questions header h3 .span-gradient {
+  background: var(--text-color-gradient);
+  background-clip: text;
+  color: transparent;
 }
 /* Our Transform Section */
-.Transform{
-    background-color: #fff9f9; 
+.Transform {
+  background-color: #fff9f9;
 }
-.Transform header h2 .start-icon{
-     border: 0.1rem solid #fceee6;
-    border-radius: 2rem;
-    background-color:#fceee6 ;
-    padding: 0.5rem 0.5rem;
+.Transform header h2 .start-icon {
+  border: 0.1rem solid #fceee6;
+  border-radius: 2rem;
+  background-color: #fceee6;
+  padding: 0.5rem 0.5rem;
 }
-.Transform header h2 .Start{
-color: #ea6731;
+.Transform header h2 .Start {
+  color: #ea6731;
 }
 .Transform .right-form input.form-control,
 .Transform .right-form textarea.form-control,
-.Transform .right-form select.form-select{
-    background-color: #f3f4f6;
+.Transform .right-form select.form-select {
+  background-color: #f3f4f6;
 }
- .Transform .right-form input.form-control:focus,
+.Transform .right-form input.form-control:focus,
 .Transform .right-form textarea.form-control:focus,
-.Transform .right-form select.form-select:focus{
-    background-color: white;
-}   
-.form-check-input:checked{
-    background-color: #f8e5df;
-   border-color: #ea6731;
+.Transform .right-form select.form-select:focus {
+  background-color: white;
 }
-.form-check-input:focus{
-box-shadow: 0 0 0 .25rem transparent;
-border-color: #ea6731;
+.form-check-input:checked {
+  background-color: #f8e5df;
+  border-color: #ea6731;
+}
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem transparent;
+  border-color: #ea6731;
 }
 
 .Transform .right-form .form-card {
- border: 0.1rem solid #e6e8ec ;
+  border: 0.1rem solid #e6e8ec;
 }
 .Transform .right-form .form-card:hover {
- border: 0.1rem solid #ea6731 ;
- background-color: #fef6f3;
+  border: 0.1rem solid #ea6731;
+  background-color: #fef6f3;
 }
-.Transform .right-form .form-card:hover .form-span{
-    color: #ea6731;
+.Transform .right-form .form-card:hover .form-span {
+  color: #ea6731;
 }
-.Transform .right-form .btn-form{
-    background: var(--text-color-gradient);
-    transition: all 0.5s ease-in-out;
+.Transform .right-form .btn-form {
+  background: var(--text-color-gradient);
+  transition: all 0.5s ease-in-out;
 }
-.Transform .right-form .btn-form:hover{
-        transform:translateY(-5px);
-    box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
+.Transform .right-form .btn-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
 }
-.form-control:focus{
-    border-color:#ea6731 ;
-    box-shadow: 0.1rem 0.1rem 0.5rem #ea6731;
+.form-control:focus {
+  border-color: #ea6731;
+  box-shadow: 0.1rem 0.1rem 0.5rem #ea6731;
 }
-.form-select:focus{
-     border-color:#ea6731 ;
-    box-shadow: 0.1rem 0.1rem 0.5rem #ea6731;
+.form-select:focus {
+  border-color: #ea6731;
+  box-shadow: 0.1rem 0.1rem 0.5rem #ea6731;
 }
 .Transform .left-form .left-form-icon i {
-    background-color: #ca6b3b;
+  background-color: #ca6b3b;
   border: 0.1rem solid #ca6b3b;
   border-radius: 25%;
-padding: 1.5rem 1.5rem;
-width: 4rem;
-height: 4rem;
-margin-block: 1rem;
- color: white;
+  padding: 1.5rem 1.5rem;
+  width: 4rem;
+  height: 4rem;
+  margin-block: 1rem;
+  color: white;
 }
 
 /* Our navbar Section */
-.navbar .clarity-cube i{
-      background: var(--text-color-gradient);
+.navbar .clarity-cube i {
+  background: var(--text-color-gradient);
   border: 0.1rem solid var(--text-color-gradient);
   border-radius: 25%;
-padding: 1rem 1rem;
-width: 3rem;
-height: 3rem;
-margin-block: 1rem;
- color: white;
+  padding: 1rem 1rem;
+  width: 3rem;
+  height: 3rem;
+  margin-block: 1rem;
+  color: white;
 }
-.navbar .Clarity-text{
-    background: var(--text-color-gradient);
-     background-clip: text;
-      color:transparent;
+.navbar .Clarity-text {
+  background: var(--text-color-gradient);
+  background-clip: text;
+  color: transparent;
 }
-.navbar-nav .nav-item:hover{
-    border-bottom: 0.1rem solid var(--navbar-color) ;
+.navbar-nav .nav-item:hover {
+  border-bottom: 0.1rem solid var(--navbar-color);
 }
-.navbar-nav .nav-item .active{
-    border-bottom: 0.1rem solid var(--navbar-color) ;
+.navbar-nav .nav-item .active {
+  border-bottom: 0.1rem solid var(--navbar-color);
 }
-.navbar-nav:hover{
---bs-navbar-hover-color: var(--navbar-color);
+.navbar-nav:hover {
+  --bs-navbar-hover-color: var(--navbar-color);
 }
-.navbar-nav.active{
---bs-navbar-hover-color: var(--navbar-color);
+.navbar-nav.active {
+  --bs-navbar-hover-color: var(--navbar-color);
 }
-.navbar-nav .nav-link.active:hover, .navbar-nav .nav-link.show:hover{
- --bs-navbar-active-color: var(--navbar-color);
+.navbar-nav .nav-link.active:hover,
+.navbar-nav .nav-link.show:hover {
+  --bs-navbar-active-color: var(--navbar-color);
 }
-.navbar-nav .nav-link.active.active, .navbar-nav .nav-link.show.active{
- --bs-navbar-active-color: var(--navbar-color);
+.navbar-nav .nav-link.active.active,
+.navbar-nav .nav-link.show.active {
+  --bs-navbar-active-color: var(--navbar-color);
 }
-.navbar .link-span{
-    color: #424c5d;
+.navbar .link-span {
+  color: #424c5d;
 }
-.navbar .link-span:hover{
- color: var(--navbar-color);
+.navbar .link-span:hover {
+  color: var(--navbar-color);
 }
-.navbar .btn-navbar{
-    background: var(--text-color-gradient);
-    padding: 1rem 1rem;
-    transition: all 0.5s ease-in-out;
+.navbar .btn-navbar {
+  background: var(--text-color-gradient);
+  padding: 1rem 1rem;
+  transition: all 0.5s ease-in-out;
 }
-.navbar .btn-navbar:hover{
-     transform:translateY(-5px);
-    box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
+.navbar .btn-navbar:hover {
+  transform: translateY(-5px);
+  box-shadow: 0rem 0.5rem 0.5rem var(--shadow-color);
 }
 
 /* حاجات نسيتها  */
-.Technology-Stack h2 .technology-stack{
-      border: 0.1rem solid #fceee6;
-    border-radius: 2rem;
-    background-color:#fceee6 ;
-    padding: 0.5rem 0.5rem;
+.Technology-Stack h2 .technology-stack {
+  border: 0.1rem solid #fceee6;
+  border-radius: 2rem;
+  background-color: #fceee6;
+  padding: 0.5rem 0.5rem;
 }
-.Client-Testimonials h2 .client-testimonials{
-      border: 0.1rem solid #fceee6;
-    border-radius: 2rem;
-    background-color:#fceee6 ;
-    padding: 0.5rem 0.5rem;
+.Client-Testimonials h2 .client-testimonials {
+  border: 0.1rem solid #fceee6;
+  border-radius: 2rem;
+  background-color: #fceee6;
+  padding: 0.5rem 0.5rem;
 }
-.Our-Services h2 .our-services{
-     border: 0.1rem solid #fceee6;
-    border-radius: 2rem;
-    background-color:#fceee6 ;
-    padding: 0.5rem 0.5rem;
+.Our-Services h2 .our-services {
+  border: 0.1rem solid #fceee6;
+  border-radius: 2rem;
+  background-color: #fceee6;
+  padding: 0.5rem 0.5rem;
 }
