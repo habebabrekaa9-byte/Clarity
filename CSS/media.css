@@ -1,0 +1,23 @@
+@media  (min-width: 400px) and (max-width: 992px) {
+ .Transform .transform-row{
+  background: linear-gradient(to bottom,white 55%, #bd460a 45%);
+  box-shadow: 0.1rem 0.1rem 0.8rem #d6d5d5;
+}
+}
+@media  (min-width: 200px) and (max-width: 400px) {
+ .Transform .transform-row{
+  background: linear-gradient(to bottom,white 30%, #bd460a 70%);
+  box-shadow: 0.1rem 0.1rem 0.8rem #d6d5d5;
+}
+}
+@media  (min-width: 992px) and (max-width: 1500px) {
+ .Transform .transform-row{
+  background: linear-gradient(90deg,white 65%, #bd460a 35%);
+  box-shadow: 0.1rem 0.1rem 0.8rem #d6d5d5;
+}
+}
+@media (max-width: 576px) {
+  .btn-1,.btn-2 {
+    width: 100%;
+  }
+}
